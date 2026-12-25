@@ -1,0 +1,44 @@
+[
+{
+    "model": "catalog.product",
+    "pk": 1,
+    "fields": {
+        "name": "Яблоки",
+        "description": "Полезные и сладкие",
+        "image": "",
+        "category": 2,
+        "price": "10.00",
+        "created_at": "2026-12-25T19:45:56.107Z",
+        "updated_at": "2026-12-25T19:45:56.107Z"
+    }
+},
+{
+    "model": "catalog.product",
+    "pk": 3,
+    "fields": {
+        "name": "Огурцы",
+        "description": "Полезные, но не сладкие",
+        "image": "",
+        "category": 1,
+        "price": "8.00",
+        "created_at": "2026-12-25T19:47:27.747Z",
+        "updated_at": "2026-12-25T19:47:27.747Z"
+    }
+},
+{
+    "model": "catalog.category",
+    "pk": 1,
+    "fields": {
+        "name": "Овощи",
+        "description": "Полезные, но не вкусные"
+    }
+},
+{
+    "model": "catalog.category",
+    "pk": 2,
+    "fields": {
+        "name": "Фрукты",
+        "description": "Полезные и вкусные"
+    }
+}
+]
