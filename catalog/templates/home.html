@@ -1,5 +1,4 @@
 {% extends 'base.html' %}
-{% load my_tags %}
 {% block content %}
 <section class="py-5 text-center container">
     <div class="row py-lg-5">
@@ -16,7 +15,7 @@
             <div class="col">
                 <div class="card shadow-sm">
                     <img height="225" class="rounded-3 mb-3"
-                         src="{{ products.image | media_filter }}"
+                         src="/media/products/image/{{ product.name|lower }}.webp"
                          alt="Здесь должен быть картинка продукта: {{ product.name }}">
                     <div class="card-body">
                         <h2 class="card-text px-1">{{ product.name }}</h2>
