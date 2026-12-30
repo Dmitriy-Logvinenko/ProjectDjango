@@ -26,7 +26,7 @@ class Product(models.Model):
         null=True, blank=True, verbose_name='Описание продукта', help_text='Напишите что-нибудь'
     )
     image = models.ImageField(
-        upload_to='media/image_products',
+        upload_to='products/image',
         null=True,
         blank=True,
         verbose_name='Изображение',
