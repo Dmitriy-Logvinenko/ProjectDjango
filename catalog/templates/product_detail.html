@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="album py-5 bg-body-tertiary">
+    <div class=" container d-md-flex flex-md-equal w-100 mt-5 ps-md-3">
+        <div class="card shadow-sm me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden">
+            <div class="mb-2">
+                <h2 class="display-5">{{ product.name }}</h2>
+            </div>
+            <img class="rounded-3 mb-3" src="{{ products.image | media_filter }}">
+            <div class="col">
+                <div class="card mb-4 rounded-3 shadow-sm">
+                    <div class="card-header py-3"><h1 class="my-0 fw-normal">${{ product.price }}</h1></div>
+                    <div class="card-body">
+                        <h3 class="my-0 fw-normal">{{ product.category }}</h3>
+                        <p class="card-text">{{ product.description|truncatechars:100 }}</p>
+                        <ul class="list-unstyled mt-3 mb-4">
+                            <li>Дата создания публикации:</li>
+                            <li>{{ product.created_at }}</li>
+                            <li>Дата последнего изменения:</li>
+                            <li>{{ product.updated_at }}</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-outline-primary">Купить</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card shadow-sm me-md-3 pt-3 px-3 pt-md-5 px-md-5 overflow-hidden w-50">
+            <div class="col">
+                <div class="card mb-4 rounded-3 shadow-sm">
+                    <div class="card-body">
+                        <h6 class="card-text">{{ product.description }}</h6>
+                        <p>Представьте, что тут очень много текста.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
